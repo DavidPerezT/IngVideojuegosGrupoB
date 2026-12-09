@@ -1,4 +1,4 @@
-﻿namespace GameLoop;
+﻿namespace v0;
 
 using GameLoopImp = FixedGameLoop;
 

@@ -1,7 +1,7 @@
 ﻿using System.Numerics;
 using Raylib_cs;
 
-namespace GameLoop;
+namespace v0;
 
 public class FixedGameLoop
 {
@@ -57,7 +57,6 @@ public class FixedGameLoop
     private void Update(float deltaTime)
     {
         // Update game logic
-        // player.Update(deltaTime);
     }
 
     private void FixedUpdate(float fixedDeltaTime)

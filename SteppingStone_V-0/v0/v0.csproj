@@ -11,4 +11,12 @@
         <PackageReference Include="Raylib-cs" Version="8.1.0-rc.1" />
     </ItemGroup>
 
+    <ItemGroup>
+      <Folder Include="assets\" />
+      <Folder Include="src\GameLogic\" />
+      <Folder Include="src\Elements\" />
+      <Folder Include="src\Buildings\" />
+      <Folder Include="src\LevelLogic\" />
+    </ItemGroup>
+
 </Project>
