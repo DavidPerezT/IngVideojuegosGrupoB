@@ -14,9 +14,8 @@
     <ItemGroup>
       <Folder Include="assets\" />
       <Folder Include="src\GameLogic\" />
-      <Folder Include="src\Elements\" />
-      <Folder Include="src\Buildings\" />
       <Folder Include="src\LevelLogic\" />
+      <Folder Include="src\Scenes\" />
     </ItemGroup>
 
 </Project>

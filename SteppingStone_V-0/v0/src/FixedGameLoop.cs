@@ -3,6 +3,10 @@ using Raylib_cs;
 
 namespace v0;
 
+/*
+ * Gameloop básico
+*/
+
 public class FixedGameLoop
 {
     private const int FPS = 60;
@@ -41,10 +45,13 @@ public class FixedGameLoop
 
     private void Init()
     {
+
         Raylib.InitWindow(
             SCREEN_WIDTH,
             SCREEN_HEIGHT,
             "Test");
+
+        //Raylib.ToggleBorderlessWindowed();
 
         Raylib.SetTargetFPS(FPS);
     }
@@ -69,7 +76,7 @@ public class FixedGameLoop
         // Render
         Raylib.BeginDrawing();
             
-        // Rener: clean background
+        // Render: clean background
         Raylib.ClearBackground(Color.Black);
 
         RenderFpsCounter();
