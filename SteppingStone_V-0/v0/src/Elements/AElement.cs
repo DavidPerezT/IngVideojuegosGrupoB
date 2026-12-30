@@ -6,6 +6,7 @@ using System.Linq;
 using System.Numerics;
 using System.Text;
 using System.Threading.Tasks;
+using v0.src.Patrones;
 
 namespace v0.src.Elements;
 
@@ -14,9 +15,9 @@ namespace v0.src.Elements;
  * Base del prototipo elemento
 */
 
-public abstract class AElement : IGameObject
+public abstract class AElement : IGameObject, IPrototype<AElement>
 {
-    public Vector2 position;
+    protected Vector2 position;
     protected abstract Raylib_cs.Rectangle Sprite { get; set; }
     //También añadir como atributo la lista de recetas
 
@@ -25,6 +26,14 @@ public abstract class AElement : IGameObject
         this.position = position;
         // Los sprites no se como ponerlos alv :V
     }
+
+    protected AElement(AElement other)
+    {
+        this.position = other.position;
+        // Igual con los sprites
+    }
+
+    public abstract AElement Clone();
 
     public void FixedUpdate(float fixedDeltaTime)
     {
@@ -54,4 +63,5 @@ public abstract class AElement : IGameObject
     {
         throw new NotImplementedException();
     }
+
 }

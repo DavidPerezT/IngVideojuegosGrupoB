@@ -1,17 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
+﻿/*
+ * Edificio genérico
+*/
+
 using System.Numerics;
-using System.Text;
-using System.Threading.Tasks;
 using v0.src.Elements;
 
 namespace v0.src.Buildings;
 
-/*
- * Edificio genérico
- * Base del prototipo edificio
-*/
 
 public abstract class ABuilding : IGameObject
 {
@@ -53,4 +48,5 @@ public abstract class ABuilding : IGameObject
     {
         throw new NotImplementedException();
     }
+
 }

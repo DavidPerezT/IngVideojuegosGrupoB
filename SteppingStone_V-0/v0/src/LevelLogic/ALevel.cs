@@ -7,7 +7,8 @@ using System.Threading.Tasks;
 namespace v0.src.LevelLogic;
 
 /*
- * Clase abstracta que define los elementos de un nivel
+ * Clase abstracta que define y controla los elementos de un nivel
+ * Es un observador (del patrón observer)
 */
 
 public abstract class ALevel

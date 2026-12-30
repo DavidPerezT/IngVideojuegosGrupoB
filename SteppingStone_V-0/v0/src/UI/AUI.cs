@@ -18,8 +18,6 @@ public abstract class AUI : IGameObject
     // Fondo
 
 
-
-
     public void Destroy()
     {
         throw new NotImplementedException();
